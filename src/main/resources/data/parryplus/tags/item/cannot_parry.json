@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "#minecraft:pickaxes", "required": false },
+    { "id": "#minecraft:shovels", "required": false },
+    { "id": "#minecraft:hoes", "required": false },
+    { "id": "#minecraft:enchantable/bow", "required": false },
+    { "id": "#minecraft:enchantable/crossbow", "required": false },
+    { "id": "#c:tools/bow", "required": false },
+    { "id": "#c:tools/crossbow", "required": false }
+  ]
+}

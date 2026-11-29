@@ -1,0 +1,8 @@
+{
+  "parry_clash": {
+    "sounds": ["parryplus:parry_clash"]
+  },
+  "parry_sword": {
+    "sounds": ["parryplus:parry_sword"]
+  }
+}
